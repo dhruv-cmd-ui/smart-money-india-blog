@@ -1,5 +1,12 @@
 [
   {
+    "slug": "first-salary-financial-plan",
+    "title": "Got Your First Salary? Here's a 90-Day Financial Plan",
+    "description": "A step-by-step plan for a first-jobber: opening accounts, starting an SIP, buying term/health insurance, building an emergency fund.",
+    "date": "2026-11-25",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/first-salary-financial-plan.html"
+  },
+  {
     "slug": "budgeting-methods-compared",
     "title": "50/30/20 vs Zero-Based Budgeting: Which Fits You Better?",
     "description": "Compare two popular budgeting methods with Indian rupee examples and guidance on which personality type suits each.",
@@ -89,13 +96,6 @@
     "description": "Explain the income-replacement method for calculating term cover, common underinsurance mistakes, and when to review cover.",
     "date": "2026-11-05",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/term-insurance-how-much-cover.html"
-  },
-  {
-    "slug": "first-salary-financial-plan",
-    "title": "Got Your First Salary? Here's a 90-Day Financial Plan",
-    "description": "A step-by-step plan for a first-jobber: opening accounts, starting an SIP, buying term/health insurance, building an emergency fund.",
-    "date": "2026-11-02",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/first-salary-financial-plan.html"
   },
   {
     "slug": "nps-vs-mutual-funds-retirement",
