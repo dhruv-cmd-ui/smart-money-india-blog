@@ -1,5 +1,12 @@
 [
   {
+    "slug": "sip-vs-lumpsum",
+    "title": "SIP vs Lumpsum Investing: Which Wins in the Indian Market?",
+    "description": "Compare rupee cost averaging against lumpsum investing using historical Nifty behavior, cover when each approach makes more sense, and give a simple...",
+    "date": "2026-11-26",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/sip-vs-lumpsum.html"
+  },
+  {
     "slug": "first-salary-financial-plan",
     "title": "Got Your First Salary? Here's a 90-Day Financial Plan",
     "description": "A step-by-step plan for a first-jobber: opening accounts, starting an SIP, buying term/health insurance, building an emergency fund.",
@@ -82,13 +89,6 @@
     "description": "Quantify the long-term cost of regular plan commissions vs direct plans with a concrete compounding example.",
     "date": "2026-11-09",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/mutual-fund-direct-vs-regular.html"
-  },
-  {
-    "slug": "sip-vs-lumpsum",
-    "title": "SIP vs Lumpsum Investing: Which Wins in the Indian Market?",
-    "description": "Compare rupee cost averaging against lumpsum investing using historical Nifty behavior, cover when each approach makes more sense, and give a simple...",
-    "date": "2026-11-07",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/sip-vs-lumpsum.html"
   },
   {
     "slug": "term-insurance-how-much-cover",
