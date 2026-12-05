@@ -18,6 +18,7 @@ SITE_BASE_URL = "https://dhruv-cmd-ui.github.io/smart-money-india-blog"
 SITE_NAME = "Smart Money India"
 CONTENT_VERSION = "<!--cv2-->"  # bump when the prompt/converter changes so old bodies get rewritten
 TOOLKIT_URL = "https://payhip.com/b/IbWAZ"
+TELEGRAM_URL = "https://t.me/smartinvestingmojo"
 DISCLAIMER = (
     "Educational content only — not investment advice. Not a SEBI-registered advisor. "
     "Please consult a certified financial advisor before investing. This page may contain "
@@ -81,6 +82,7 @@ HEAD = """<!doctype html>
   <nav class="nav">
     <a href="%%ROOT%%index.html#guides">Guides</a>
     <a href="%%ROOT%%books.html">Books</a>
+    <a href="%%TELEGRAM%%" rel="noopener">Telegram</a>
     <a class="cta" href="%%TOOLKIT%%" rel="noopener">Get the Toolkit</a>
   </nav>
 </div></header>
@@ -90,7 +92,7 @@ FOOTER = """<footer class="site-footer"><div class="wrap">
   <div class="cols">
     <div><h4>Smart Money India</h4><div style="max-width:340px">Plain-language personal finance guides for Indian readers. A new guide every day.</div></div>
     <div><h4>Explore</h4><a href="%%ROOT%%index.html#guides">All guides</a><a href="%%ROOT%%books.html">Recommended books</a><a href="%%TOOLKIT%%">Wealth Toolkit (Excel)</a></div>
-    <div><h4>Follow</h4><a href="%%ROOT%%rss.xml">RSS feed</a></div>
+    <div><h4>Follow</h4><a href="%%TELEGRAM%%" rel="noopener">Join us on Telegram</a><a href="%%ROOT%%rss.xml">RSS feed</a></div>
   </div>
   <small>%%DISCLAIMER%%<br>&copy; %%YEAR%% Smart Money India</small>
 </div></footer>
@@ -107,6 +109,7 @@ TOOLKIT_BAND = """<div class="band">
 
 def _fill(template: str, **kw) -> str:
     kw.setdefault("TOOLKIT", TOOLKIT_URL)
+    kw.setdefault("TELEGRAM", TELEGRAM_URL)
     kw.setdefault("YEAR", str(datetime.now(timezone.utc).year))
     kw.setdefault("DISCLAIMER", DISCLAIMER)
     for k, v in kw.items():
@@ -170,6 +173,8 @@ def render_article(slug: str, title: str, description: str, date: str, body_html
 </div>
 <div class="cta-box"><div><strong>Want to put this into practice?</strong><span>Get ready-made Excel templates for budgeting, SIPs and net worth.</span></div>
 <a class="btn" href="%%TOOLKIT%%" rel="noopener">Get the toolkit</a></div>
+<div class="cta-box"><div><strong>Daily money tips on Telegram</strong><span>One short, practical tip a day. Free, no spam.</span></div>
+<a class="btn" href="%%TELEGRAM%%" rel="noopener">Join the channel</a></div>
 <p class="disclaimer">%%DISCLAIMER%%</p>
 </article>
 <section class="related"><div class="wrap"><h2 class="section-title">More guides</h2><p class="section-sub">Keep going. One good decision at a time.</p>
@@ -228,7 +233,7 @@ def render_index(entries: list) -> str:
   <span class="eyebrow">FREE &bull; INDIA-FOCUSED &bull; NO JARGON</span>
   <h1>Smart money decisions, <span>made simple.</span></h1>
   <p class="lead">Clear, practical guides on investing, insurance, tax and budgeting, written for Indian readers. A new guide every day.</p>
-  <a class="btn btn-primary" href="#guides">Browse the guides</a><a class="btn btn-ghost" href="books.html">Recommended books</a>
+  <a class="btn btn-primary" href="#guides">Browse the guides</a><a class="btn btn-ghost" href="books.html">Recommended books</a><a class="btn btn-ghost" href="%%TELEGRAM%%" rel="noopener">Join on Telegram</a>
   <div class="chips"><span class="chip">New guide daily</span><span class="chip">Rupee examples</span><span class="chip">Educational, not advice</span></div>
 </div></section>
 %%FEATURED%%
