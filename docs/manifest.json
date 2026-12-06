@@ -1,5 +1,12 @@
 [
   {
+    "slug": "first-salary-financial-plan",
+    "title": "Got Your First Salary? Here's a 90-Day Financial Plan",
+    "description": "A step-by-step plan for a first-jobber: opening accounts, starting an SIP, buying term/health insurance, building an emergency fund.",
+    "date": "2026-12-06",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/first-salary-financial-plan.html"
+  },
+  {
     "slug": "emergency-fund-india",
     "title": "How Much Emergency Fund Do You Really Need in India?",
     "description": "Explain the 3-6 month rule, how it differs for salaried vs self-employed readers, where to park the fund (liquid funds vs savings account), and common...",
@@ -54,13 +61,6 @@
     "description": "Compare rupee cost averaging against lumpsum investing using historical Nifty behavior, cover when each approach makes more sense, and give a simple...",
     "date": "2026-11-26",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/sip-vs-lumpsum.html"
-  },
-  {
-    "slug": "first-salary-financial-plan",
-    "title": "Got Your First Salary? Here's a 90-Day Financial Plan",
-    "description": "A step-by-step plan for a first-jobber: opening accounts, starting an SIP, buying term/health insurance, building an emergency fund.",
-    "date": "2026-11-25",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/first-salary-financial-plan.html"
   },
   {
     "slug": "budgeting-methods-compared",
