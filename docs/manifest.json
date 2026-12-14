@@ -1,5 +1,12 @@
 [
   {
+    "slug": "home-loan-prepayment-strategy",
+    "title": "Should You Prepay Your Home Loan or Invest the Extra Money?",
+    "description": "Compare home loan prepayment against investing the same amount, with a simple rate-comparison framework and tax implication notes.",
+    "date": "2026-12-14",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/home-loan-prepayment-strategy.html"
+  },
+  {
     "slug": "sip-vs-lumpsum",
     "title": "SIP vs Lumpsum Investing: Which Wins in the Indian Market?",
     "description": "Compare rupee cost averaging against lumpsum investing using historical Nifty behavior, cover when each approach makes more sense, and give a simple...",
@@ -82,13 +89,6 @@
     "description": "Quantify the long-term cost of regular plan commissions vs direct plans with a concrete compounding example.",
     "date": "2026-11-29",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/mutual-fund-direct-vs-regular.html"
-  },
-  {
-    "slug": "home-loan-prepayment-strategy",
-    "title": "Should You Prepay Your Home Loan or Invest the Extra Money?",
-    "description": "Compare home loan prepayment against investing the same amount, with a simple rate-comparison framework and tax implication notes.",
-    "date": "2026-11-28",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/home-loan-prepayment-strategy.html"
   },
   {
     "slug": "budgeting-methods-compared",
