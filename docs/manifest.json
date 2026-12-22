@@ -1,5 +1,12 @@
 [
   {
+    "slug": "health-insurance-sum-insured",
+    "title": "How Much Health Insurance Cover Do You Actually Need?",
+    "description": "Cover rising medical inflation in India, how to calculate adequate sum insured by city tier and family size, and common underinsurance traps.",
+    "date": "2026-12-22",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/health-insurance-sum-insured.html"
+  },
+  {
     "slug": "mutual-fund-direct-vs-regular",
     "title": "Direct vs Regular Mutual Funds: How Much Does It Really Cost You?",
     "description": "Quantify the long-term cost of regular plan commissions vs direct plans with a concrete compounding example.",
@@ -68,13 +75,6 @@
     "description": "Explain interest rate risk, credit risk, and duration in debt funds for an Indian reader considering them as an FD alternative.",
     "date": "2026-12-09",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/debt-funds-explained-india.html"
-  },
-  {
-    "slug": "health-insurance-sum-insured",
-    "title": "How Much Health Insurance Cover Do You Actually Need?",
-    "description": "Cover rising medical inflation in India, how to calculate adequate sum insured by city tier and family size, and common underinsurance traps.",
-    "date": "2026-12-08",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/health-insurance-sum-insured.html"
   },
   {
     "slug": "retirement-planning-30s-india",
