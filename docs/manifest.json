@@ -1,5 +1,12 @@
 [
   {
+    "slug": "index-funds-beginners-india",
+    "title": "Index Funds for Beginners: A Simple India-Focused Guide",
+    "description": "Explain what an index fund is, Nifty 50 vs Sensex tracking funds, expense ratios, and how a beginner should pick their first one.",
+    "date": "2027-01-02",
+    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/index-funds-beginners-india.html"
+  },
+  {
     "slug": "debt-funds-explained-india",
     "title": "Debt Mutual Funds Explained: Risk, Returns, and When to Use Them",
     "description": "Explain interest rate risk, credit risk, and duration in debt funds for an Indian reader considering them as an FD alternative.",
@@ -96,12 +103,5 @@
     "description": "Explain the income-replacement method for calculating term cover, common underinsurance mistakes, and when to review cover.",
     "date": "2026-12-19",
     "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/term-insurance-how-much-cover.html"
-  },
-  {
-    "slug": "index-funds-beginners-india",
-    "title": "Index Funds for Beginners: A Simple India-Focused Guide",
-    "description": "Explain what an index fund is, Nifty 50 vs Sensex tracking funds, expense ratios, and how a beginner should pick their first one.",
-    "date": "2026-12-16",
-    "url": "https://dhruv-cmd-ui.github.io/smart-money-india-blog/articles/index-funds-beginners-india.html"
   }
 ]
